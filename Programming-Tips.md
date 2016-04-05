@@ -1,0 +1,1 @@
+Here is some records for programming tips.
